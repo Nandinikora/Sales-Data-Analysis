@@ -33,5 +33,12 @@ profitability.
 - Total Sales Analysis
 - Total Profit Analysis
 - Order Analysis
+## Key Business Insights
 
+- Identified top-performing products based on sales.
+- Compared sales performance across four regions.
+- Analyzed profit contribution by region.
+- Observed differences in sales and profitability.
+- Used interactive region filters to explore business performance.
+- 
   
