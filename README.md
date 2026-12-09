@@ -12,3 +12,26 @@ profitability.
 
 ## Dashboard Preview
 ![Sales Dashboard](Dashboard_screenshot.png.png)
+## Project Objectives
+
+- Analyze overall sales performance.
+- Identify top-performing products.
+- Compare sales across different regions.
+- Analyze regional profitability.
+- Understand business performance.
+
+## Key Performance Indicators (KPIs)
+
+- Total Sales: 775K
+- Total Profit: 135.94K
+- Total Orders: 100
+
+## Analysis Performed
+
+- Product-wise Sales Analysis
+- Region-wise Profit Analysis
+- Total Sales Analysis
+- Total Profit Analysis
+- Order Analysis
+
+  
