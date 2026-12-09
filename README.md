@@ -40,5 +40,17 @@ profitability.
 - Analyzed profit contribution by region.
 - Observed differences in sales and profitability.
 - Used interactive region filters to explore business performance.
-- 
+- ## Key Insights
+
+1. Total Sales reached 775K across 100 orders.
+2. Total Profit generated was 135.94K.
+3. The South region recorded the highest sales among all regions.
+4. The West region recorded the lowest sales.
+5. Product-wise analysis helps identify top-performing products.
+6. Regional analysis helps understand business performance.
+
+## Conclusion
+
+This project demonstrates how Power BI can be used to analyze sales data, track business performance, identify trends, and support data-driven decision-making.
+
   
